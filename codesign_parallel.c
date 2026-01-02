@@ -170,6 +170,8 @@ static worker_assignment *calculate_assignments(int binaries_count, int cpu_coun
     fprintf(stderr, "codesign_parallel: Signing %d binaries across %d workers (%d per worker", binaries_count, worker_count, count);
     if (reminder > 0) {
       fprintf(stderr, " + %d extra for the last worker)", reminder);
+    } else {
+      fprintf(stderr, ")");
     }
     fprintf(stderr, "\n");
   }
